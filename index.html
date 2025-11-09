@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phone Number Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Phone Number Tracker</h1>
+        <div class="form-container">
+            <form id="phoneForm">
+                <input type="text" id="phoneNumber" placeholder="Enter phone number" required>
+                <input type="text" id="location" placeholder="Enter location (e.g., New York, NY)" required>
+                <button type="submit">Add to Map</button>
+            </form>
+        </div>
+        <div id="map"></div>
+    </div>
+    <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY_HERE"></script>
+    <script src="script.js"></script>
+</body>
+</html>
